@@ -13,5 +13,5 @@ int main() {
     cout << "Enter two numbers: ";
     cin >> x >> y;
     cout << "GCD of " << x << " and " << y << " is " << gcd(x, y) << endl;
-    return 0;
+
 }
